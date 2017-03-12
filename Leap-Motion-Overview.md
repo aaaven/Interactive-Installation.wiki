@@ -6,44 +6,44 @@
 
 ## Introduction/ 简介
 
-![](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_View.jpg)
-
 - Optical sensors and infrared light/ 光学传感器和红外传感器
 
-![direaction diagram](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Axes.png)
+![](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_View.jpg)
 
 - Direction and placement/ 设备方向设置
 
-![tracking area](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_InteractionBox.png)
+![direaction diagram](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Axes.png)
 
 - Effective range and angle/ 有效角度和高度, 覆盖角度约为150度，高度约为25mm-600mm(以设备表面为起点计算)
+
+![tracking area](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_InteractionBox.png)
 
 ##Tracking data/ 捕捉模式和内容 
 
 - Arms/ 手臂
 ![arms](TBA)
 
-（TBA）The orientation, length, width, and end points of an arm/ 捕捉小臂的方向长度、宽度以及起终点，当手肘不再相机捕捉区域时，leap motion将基于历史数据计算出实时位置
+**（TBA）The orientation, length, width, and end points of an arm/ 捕捉小臂的方向长度、宽度以及起终点，当手肘不再相机捕捉区域时，leap motion将基于历史数据计算出实时位置**
 
 - Hands/ 手掌
 ![hands](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Palm_Vectors.png)
 
-palmNormal() and direction() vectors
+**palmNormal() and direction() vectors
 
-The orientation of the hand/手掌方向.
+The orientation of the hand/手掌方向.**
 
 - Figners/ 手指
 ![figners](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Finger_Model.png)
 
-Finger |Finger_tipPosition|_ and |Finger_direction|_ vectors
+**Finger |Finger_tipPosition|_ and |Finger_direction|_ vectors
 
-The position of a finger tip and the general direction in which a finger is pointing/ 指尖位置和手指指向方向
+The position of a finger tip and the general direction in which a finger is pointing/ 指尖位置和手指指向方向**
 
 ![bone](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Finger_Model.png)
 
-Bone object
+**Bone object
 
-The position and orientation of each anatomical finger bone. All fingers contain four bones ordered from base to tip/ 每个指节的位置和方向，每根手指包括从手掌到指尖四个指节
+The position and orientation of each anatomical finger bone. All fingers contain four bones ordered from base to tip/ 每个指节的位置和方向，每根手指包括从手掌到指尖四个指节**
 
 - Sensor Images/ 相机数据
 
