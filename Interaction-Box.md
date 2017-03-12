@@ -11,10 +11,8 @@
 *用户的手停留在盒子区域内将保证最有效的动作捕捉*
 
 ![front side diagram](https://di4564baj7skl.cloudfront.net/documentation/images/IBox_Diagram.png)
-*正面尺寸示意图*
 
-![right side diagram](https://di4564baj7skl.cloudfront.net/documentation/images/IBox_Diagram.png)
-*侧面尺寸示意图*
+*正面&侧面尺寸示意图*
 
 ![interaction height](https://kppdog.bn1304.livefilestore.com/y3mPAEzyAcbpvo653dTcN8lRVEglmYmoqjSo9hvyBjIhCBLCLq_IQzfGg-MEEv5tkZeuXLe9e5LvLzGjpxMfjc8jyFV58gti56UNnmVGKUuKzZ3At6RSm7XWG2D6LJHxYCyJ0m5AMR7nnxAzyhPABKeP6ImgvnOapZuLJuGgA3_mqo?width=660&height=503&cropmode=none)
 
