@@ -6,26 +6,26 @@
 
 ## Introduction/ 简介
 
-- Optical sensors and infrared light/ 光学传感器和红外传感器
+####Optical sensors and infrared light/ 光学传感器和红外传感器
 
 ![](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_View.jpg)
 
-- Direction and placement/ 设备方向设置
+####Direction and placement/ 设备方向设置
 
 ![direaction diagram](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Axes.png)
 
-- Effective range and angle/ 有效角度和高度, 覆盖角度约为150度，高度约为25mm-600mm(以设备表面为起点计算)
+####Effective range and angle/ 有效角度和高度, 覆盖角度约为150度，高度约为25mm-600mm(以设备表面为起点计算)
 
 ![tracking area](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_InteractionBox.png)
 
 ##Tracking data/ 捕捉模式和内容 
 
-- Arms/ 手臂
+####Arms/ 手臂
 ![arms](TBA)
 
 **（TBA）The orientation, length, width, and end points of an arm/ 捕捉小臂的方向长度、宽度以及起终点，当手肘不再相机捕捉区域时，leap motion将基于历史数据计算出实时位置**
 
-- Hands/ 手掌
+####Hands/ 手掌
 
 ![hands](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Palm_Vectors.png)
 
@@ -34,7 +34,7 @@
 *The orientation of the hand/手掌方向.*
 
 
-- Figners/ 手指
+####Figners/ 手指
 
 ![figners](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Finger_Model.png)
 
@@ -50,11 +50,13 @@
 *The position and orientation of each anatomical finger bone. All fingers contain four bones ordered from base to tip/ 每个指节的位置和方向，每根手指包括从手掌到指尖四个指节*
 
 
-- Sensor Images/ 相机数据
+####Sensor Images/ 相机数据
 
-- *Raw sensor image with superimposed calibration points/ 叠加校准系统的相机数据*
+######*Raw sensor image with superimposed calibration points/ 叠加校准系统的相机数据*
+
 ![raw sensor image](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Image_Raw.png)
 
 
-- *Camera image/相机数据*
+######*Camera image/相机数据*
+
 ![infrad sensor image](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Image_Rays.png)
