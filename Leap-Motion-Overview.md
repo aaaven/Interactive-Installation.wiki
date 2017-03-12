@@ -23,7 +23,7 @@
 ####Arms/ 手臂
 ![arms](TBA)
 
-**（TBA）The orientation, length, width, and end points of an arm/ 捕捉小臂的方向长度、宽度以及起终点，当手肘不再相机捕捉区域时，leap motion将基于历史数据计算出实时位置**
+*（TBA）The orientation, length, width, and end points of an arm/ 捕捉小臂的方向长度、宽度以及起终点，当手肘不再相机捕捉区域时，leap motion将基于历史数据计算出实时位置*
 
 ####Hands/ 手掌
 
@@ -36,13 +36,15 @@
 
 ####Figners/ 手指
 
+######Finger tips/ 指尖
+
 ![figners](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Finger_Model.png)
 
 *Finger |Finger_tipPosition|_ and |Finger_direction|_ vectors*
 
 *The position of a finger tip and the general direction in which a finger is pointing/ 指尖位置和手指指向方向*
 
-
+######Bone/ 指节 
 ![bone](https://dab1nmslvvntp.cloudfront.net/wp-content/uploads/2014/10/1411789738human-hand-bones.png)
 
 *Bone object*
