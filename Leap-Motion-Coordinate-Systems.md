@@ -28,10 +28,14 @@ Origin/原点：Leap Motion上表面中心点
 
 - 重设区间
 
+*取有效区间*
  ![区间](https://di4564baj7skl.cloudfront.net/documentation/images/CoordinateThermometer.png)
 
+*转换区间*
  ![区间计算](https://lepdog.bn1304.livefilestore.com/y3mxg67lKe2TGMc5roxymT9i6AUUzT6FEb7IKXdN2pUHpFv4bV_gtrPUmV3OjJd7FRsvhxvW-GqtQu7Hy66mi6DslyvZFEVWNtyt1lgFQGdF1AqNqkvFb-v4NxY-_a6Ic1WCJsO6YB-sY6BF6ZOOXr7EkIO6P1-oEhWqeDVRGoFcew?width=438&height=205&cropmode=none)
 
+
 - 区域选择
- ![区域选择](https://lepdog.bn1304.livefilestore.com/y3mxg67lKe2TGMc5roxymT9i6AUUzT6FEb7IKXdN2pUHpFv4bV_gtrPUmV3OjJd7FRsvhxvW-GqtQu7Hy66mi6DslyvZFEVWNtyt1lgFQGdF1AqNqkvFb-v4NxY-_a6Ic1WCJsO6YB-sY6BF6ZOOXr7EkIO6P1-oEhWqeDVRGoFcew?width=438&height=205&cropmode=none)
+
+ ![区域选择](https://kupdog.bn1304.livefilestore.com/y3mUM4MtEc8Klf167OmMXIPT-AT6TbS8NF8-3nn-9babbmtVkkW7Lxe1ZuptRVKtHQ6M_glk3bex8IQ6SDuJcJKNvi0gOL_6wz_VZJHC7kY3hOy4SrIlZ77U248x-Jn840qr_TPySYlq3qXMCqU3y40Ueq7jEATgl3_2s86xsCAtm8?width=670&height=234&cropmode=none)
 
