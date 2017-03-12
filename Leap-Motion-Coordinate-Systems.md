@@ -22,11 +22,16 @@ Speed Unit/速度单位：mm/second|毫米/秒
 Origin/原点：Leap Motion上表面中心点
 
 
-
-In its normal position, that is on a desk with the user on one side and the computer monitor on the other, the user is “in front” (+z) of the controller and the monitor screen is “behind”(-z) the controller. If the user enables automatic orientation, the Leap Motion software adjusts the coordinate system if the controller is reversed (the green LED is facing away from the user). However, if the user places their controller in a different position (upside down or sideways), the Leap Motion software cannot detect or adjust for this.
-
-Design your application to encourage the user to not get too close to the Leap Motion Controller with visual cues; hovering your hands right over the controller increases the chance that fingers and hands will block each other from view.
-
 ##坐标系Mapping
 
+- XYZ坐标系选择：3D vs 2D(xy or xz)
+
+- 重设区间
+
+ ![区间](https://di4564baj7skl.cloudfront.net/documentation/images/CoordinateThermometer.png)
+
+ ![区间计算](https://lepdog.bn1304.livefilestore.com/y3mxg67lKe2TGMc5roxymT9i6AUUzT6FEb7IKXdN2pUHpFv4bV_gtrPUmV3OjJd7FRsvhxvW-GqtQu7Hy66mi6DslyvZFEVWNtyt1lgFQGdF1AqNqkvFb-v4NxY-_a6Ic1WCJsO6YB-sY6BF6ZOOXr7EkIO6P1-oEhWqeDVRGoFcew?width=438&height=205&cropmode=none)
+
+- 区域选择
+ ![区域选择](https://lepdog.bn1304.livefilestore.com/y3mxg67lKe2TGMc5roxymT9i6AUUzT6FEb7IKXdN2pUHpFv4bV_gtrPUmV3OjJd7FRsvhxvW-GqtQu7Hy66mi6DslyvZFEVWNtyt1lgFQGdF1AqNqkvFb-v4NxY-_a6Ic1WCJsO6YB-sY6BF6ZOOXr7EkIO6P1-oEhWqeDVRGoFcew?width=438&height=205&cropmode=none)
 
