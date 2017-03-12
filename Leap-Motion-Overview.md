@@ -45,7 +45,7 @@
 *The position of a finger tip and the general direction in which a finger is pointing/ 指尖位置和手指指向方向*
 
 ######Bone/ 指节 
-![bone](https://dab1nmslvvntp.cloudfront.net/wp-content/uploads/2014/10/1411789738human-hand-bones.png)
+![bone](https://lopdog.bn1304.livefilestore.com/y3mrvPjnkbMUt1-GpTLtY55QUwCXEE5SRr3aUnHNkjc6fu1chH76nG3T0t6q7L17QJ11rvHkxqf8Morb5z4ElyhiF0_aXnVOBCTpQJljXJm4LW7AQ4hyHZWIq-dknPJC9qmy-nxlBNcjkPv47y-ogRb5cqXRpIsWKXX9vF5PJVQCN8?width=684&height=486&cropmode=none)
 
 *Bone object*
 
