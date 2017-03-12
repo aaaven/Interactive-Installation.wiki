@@ -8,11 +8,11 @@
 
 ####Optical sensors and infrared light/ 光学传感器和红外传感器
 
-![](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_View.jpg)
+![sensor](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_View.jpg)
 
 ####Direction and placement/ 设备方向设置
 
-![direaction diagram](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Axes.png)
+![direction diagram](https://di4564baj7skl.cloudfront.net/documentation/images/Leap_Axes.png)
 
 ####Effective range and angle/ 有效角度和高度, 覆盖角度约为150度，高度约为25mm-600mm(以设备表面为起点计算)
 
