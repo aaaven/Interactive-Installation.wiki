@@ -1,10 +1,10 @@
 # **Leap Motion Coordinate Systems /坐标系统**
 
-######This is a translation and summary of official developer doc, original site is linking here:
+###### This is a translation and summary of official developer doc, original site is linking here:
 
 [Leap Motion Coordinate Systems (developer java doc)](https://developer.leapmotion.com/documentation/java/devguide/Leap_Coordinate_Mapping.html)
 
-##Leap Motion 坐标系
+## Leap Motion 坐标系
 
 
 Leap motion使用的坐标系统和你所使用的坐标系未必是完全相同的，因而坐标确认和转换将是使用leap motion之前第一步要确认的事情
@@ -22,7 +22,7 @@ Speed Unit/速度单位：mm/second|毫米/秒
 Origin/原点：Leap Motion上表面中心点
 
 
-##坐标系Mapping
+## 坐标系Mapping
 
 - XYZ坐标系选择：3D vs 2D(xy or xz)
 

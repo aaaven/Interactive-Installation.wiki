@@ -1,4 +1,4 @@
-#Button status: on click and off click
+# Button status: on click and off click
 
 *button-states*
 
