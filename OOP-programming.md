@@ -8,6 +8,36 @@
 *1.1.2.simple-hover-variable*
 
 - [simple-hover-Variable-01 on gist](https://gist.github.com/aaaven/7e46b8c842963d8d267bc9626c866804)
+````Processing
+
+//Aven,02/26/2017
+//Interactive Installation
+//New Media, WPP, SADA
+
+color buttonColor = color(100);
+int w = 100, h=50;
+
+void setup() {
+  size(400, 400);
+  stroke(0);
+  strokeWeight(1);
+}
+
+void draw() {
+  background(100);
+  fill(buttonColor);
+  float bx = width*0.5 - w*0.5;
+  float by = height*0.5-h*0.5;
+  rect(bx, by, w, h);
+  if (mouseX > bx && mouseX < bx+w &&
+    mouseY > by && mouseY < by+h) {
+    buttonColor = color(255, 0, 0);
+  } else {
+    buttonColor = color(100);
+  }
+}
+
+````
 
 - [simple-hover-Variable-02 on gist](https://gist.github.com/aaaven/ad3e6a9902befb1ab47be66df2959f61)
 
