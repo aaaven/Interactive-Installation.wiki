@@ -4,7 +4,7 @@
 
 ## Students works
 
-![徐子焓Andy](https://github.com/aaaven/interactive-installation/wiki/students-works/02/徐子焓 Andy G15723 .png)
+![徐子焓Andy](https://github.com/aaaven/Interactive-Installation/blob/master/stuents-works/02/%E5%BE%90%E5%AD%90%E7%84%93%20Andy%20G15723%20.png)
 
 *徐子焓Andy*
 
