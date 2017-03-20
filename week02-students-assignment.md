@@ -4,7 +4,7 @@
 
 ## Students works
 
-![徐子焓Andy](https://x4vaba.bn1304.livefilestore.com/y3mehREPpOibjRwOqBMY2VXRLsgZJQUe7Z9neam5GMTxe4ToSz3zuy8hIIIBb72cjhxVCcZgA3phYKPYdjulyrzAuUC1WECglu6ddlP2A6pzzO5Dup859jloqxc8WKAPGnsRgj9_LaOxwf1NNWjJ7pO6QEbKwktVa6ZJJeMwwTVLNs?width=660&height=434&cropmode=none)
+![徐子焓Andy](/students-works/02/徐子焓 Andy G15723 .png)
 
 *徐子焓Andy*
 
